@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quran e Paak</title>
+<meta name="claude:search" content="Demo website for Quran e Paak with five sections: Home, About, Services, Dua and the 30 Paras (Juz) of the Quran. Browse the sections from the top menu and tap a para to see its number and opening words. Deep green and gold Islamic design with Arabic calligraphy text.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f3ea;--surface:#fffdf6;--ink:#10291f;--muted:#4f6359;--green:#0e5a41;--gold:#a67c1d;--line:#d9d2bd;--onGreen:#f6f3ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a14;--surface:#12261d;--ink:#eee8d5;--muted:#a3b3a9;--green:#2f9c75;--gold:#d4aa4a;--line:#25402f;--onGreen:#0b1a14}}
+:root[data-theme="dark"]{--bg:#0b1a14;--surface:#12261d;--ink:#eee8d5;--muted:#a3b3a9;--green:#2f9c75;--gold:#d4aa4a;--line:#25402f;--onGreen:#0b1a14}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+.ar{font-family:Amiri,"Traditional Arabic",serif;direction:rtl}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:960px;margin:auto;display:flex;align-items:center;gap:6px;padding:10px 16px;overflow-x:auto}
+.logo{font:700 24px Amiri,serif;color:var(--gold);margin-right:auto;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:20px;white-space:nowrap}
+nav a.on{background:var(--green);color:var(--onGreen)}
+nav a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+main{max-width:960px;margin:auto;padding:28px 16px 56px}
+.view{display:none}.view.on{display:block}
+.hero{text-align:center;padding:36px 0 28px}
+.bism{font-size:clamp(30px,7vw,54px);color:var(--gold);line-height:1.5;margin:0}
+h1{font:700 clamp(34px,8vw,60px)/1.1 Amiri,serif;margin:8px 0}
+h2{font:700 32px Amiri,serif;margin:0 0 14px;color:var(--green)}
+p{max-width:62ch}.hero p{margin:12px auto;color:var(--muted)}
+.btn{display:inline-block;background:var(--green);color:var(--onGreen);padding:11px 24px;border-radius:24px;text-decoration:none;font-weight:600;margin:6px}
+.btn.alt{background:none;color:var(--green);border:1.5px solid var(--green)}
+.ayah{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);padding:18px 22px;margin:28px 0;border-radius:6px}
+.ayah .ar{font-size:28px;line-height:1.9}.ayah small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card h3{margin:0 0 4px;font-size:19px;color:var(--green)}.card p{margin:0;color:var(--muted);font-size:15px}
+.dua{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 22px;margin-bottom:14px}
+.dua .ar{font-size:26px;line-height:1.9;margin:0 0 8px}.dua em{color:var(--muted)}.dua b{display:block;color:var(--gold);font-size:14px;margin-top:6px}
+.paras{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.paras button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 8px;cursor:pointer;text-align:center}
+.paras button:hover,.paras button.sel{border-color:var(--gold);background:var(--green);color:var(--onGreen)}
+.paras b{display:block;font:700 26px Amiri,serif;color:var(--gold)}.paras button:hover b,.paras button.sel b{color:var(--onGreen)}
+#info{min-height:56px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 18px;margin-bottom:16px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:20px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){.view.on{animation:f .35s}@keyframes f{from{opacity:0}}}
+</style>
+</head>
+<body>
+<header><nav id="nav">
+<span class="logo ar">قرآنِ پاک</span>
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#dua">Dua</a><a href="#paras">30 Paras</a>
+</nav></header>
+<main>
+
+<section class="view" id="home">
+<div class="hero">
+<p class="bism ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<h1>Quran e Paak</h1>
+<p>Read, learn and reflect on the Holy Quran. Browse all 30 paras, learn daily duas, and find lessons for every age.</p>
+<a class="btn" href="#paras">Open the 30 Paras</a><a class="btn alt" href="#dua">Read duas</a>
+</div>
+<div class="ayah"><p class="ar" style="margin:0">إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ</p><small>Surah Al-Isra 17:9. This Quran guides to what is most upright.</small></div>
+<div class="grid">
+<div class="card"><h3>30 Paras</h3><p>Every para with its opening words.</p></div>
+<div class="card"><h3>Duas</h3><p>Duas from the Quran with meaning.</p></div>
+<div class="card"><h3>Learning</h3><p>Tajweed, Hifz and translation classes.</p></div>
+</div>
+</section>
+
+<section class="view" id="about">
+<h2>About Quran e Paak</h2>
+<p>Quran e Paak is a simple, calm place to stay close to the Quran. We want every person, child or adult, to read it correctly, understand it and live by it.</p>
+<p>The Quran has 114 surahs and is divided into 30 equal parts called paras (juz), so it can be read in one month, a para each day, especially during Ramadan.</p>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>Our mission</h3><p>Make the Quran easy to reach for everyone.</p></div>
+<div class="card"><h3>Our approach</h3><p>Clear text, correct pronunciation, simple meaning.</p></div>
+<div class="card"><h3>Demo site</h3><p>This is a demo. Content can be replaced with your own.</p></div>
+</div>
+</section>
+
+<section class="view" id="services">
+<h2>Services</h2>
+<div class="grid">
+<div class="card"><h3>Nazra Quran</h3><p>Learn to read the Quran fluently with a teacher.</p></div>
+<div class="card"><h3>Tajweed</h3><p>Correct pronunciation rules, step by step.</p></div>
+<div class="card"><h3>Hifz</h3><p>Memorise with a daily revision plan.</p></div>
+<div class="card"><h3>Translation and Tafseer</h3><p>Understand the meaning in Urdu and English.</p></div>
+<div class="card"><h3>Kids classes</h3><p>Gentle, short lessons for young learners.</p></div>
+<div class="card"><h3>Online classes</h3><p>Join from home at a time that suits you.</p></div>
+</div>
+</section>
+
+<section class="view" id="dua">
+<h2>Duas from the Quran</h2>
+<div class="dua"><p class="ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p><em>Our Lord, give us good in this world and good in the Hereafter, and protect us from the Fire.</em><b>Al-Baqarah 2:201</b></div>
+<div class="dua"><p class="ar">رَبِّ زِدْنِي عِلْمًا</p><em>My Lord, increase me in knowledge.</em><b>Ta-Ha 20:114</b></div>
+<div class="dua"><p class="ar">رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي</p><em>My Lord, expand my chest and make my task easy for me.</em><b>Ta-Ha 20:25-26</b></div>
+<div class="dua"><p class="ar">رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ</p><em>Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will be among the losers.</em><b>Al-A’raf 7:23</b></div>
+</section>
+
+<section class="view" id="paras">
+<h2>The 30 Paras</h2>
+<div id="info">Tap a para to see its details.</div>
+<div class="paras" id="pgrid"></div>
+</section>
+
+</main>
+<footer>Quran e Paak · Demo website</footer>
+<script>
+var P=[["الٓمٓ","Alif Lam Meem"],["سَيَقُولُ","Sayaqool"],["تِلْكَ ٱلرُّسُلُ","Tilkar Rusul"],["لَن تَنَالُوا","Lan Tanaloo"],["وَٱلْمُحْصَنَاتُ","Wal Muhsanat"],["لَا يُحِبُّ ٱللَّهُ","La Yuhibbullah"],["وَإِذَا سَمِعُوا","Wa Iza Samiu"],["وَلَوْ أَنَّنَا","Wa Lau Annana"],["قَالَ ٱلْمَلَأُ","Qalal Mala"],["وَٱعْلَمُوا","Wa A’lamu"],["يَعْتَذِرُونَ","Yatazeroon"],["وَمَا مِن دَآبَّةٍ","Wa Ma Min Dabbatin"],["وَمَا أُبَرِّئُ","Wa Ma Ubarri’u"],["رُبَمَا","Rubama"],["سُبْحَانَ ٱلَّذِي","Subhanallazi"],["قَالَ أَلَمْ","Qal Alam"],["ٱقْتَرَبَ","Iqtaraba"],["قَدْ أَفْلَحَ","Qad Aflaha"],["وَقَالَ ٱلَّذِينَ","Wa Qalallazina"],["أَمَّنْ خَلَقَ","A’man Khalaq"],["ٱتْلُ مَا أُوحِيَ","Utlu Ma Oohi"],["وَمَن يَقْنُتْ","Wa Man Yaqnut"],["وَمَا لِيَ","Wa Mali"],["فَمَنْ أَظْلَمُ","Faman Azlamu"],["إِلَيْهِ يُرَدُّ","Ilayhi Yuraddu"],["حمٓ","Ha Meem"],["قَالَ فَمَا خَطْبُكُمْ","Qala Fama Khatbukum"],["قَدْ سَمِعَ ٱللَّهُ","Qad Sami Allah"],["تَبَارَكَ ٱلَّذِي","Tabarakallazi"],["عَمَّ","Amma"]];
+var g=document.getElementById("pgrid"),info=document.getElementById("info");
+P.forEach(function(p,i){var b=document.createElement("button");b.innerHTML='<b>'+(i+1)+'</b><span class="ar" style="font-size:20px">'+p[0]+'</span><br><small>'+p[1]+'</small>';
+b.onclick=function(){[].forEach.call(g.children,function(x){x.classList.remove("sel")});b.classList.add("sel");info.innerHTML='<b>Para '+(i+1)+' of 30</b>: '+p[1]+' <span class="ar" style="font-size:22px">'+p[0]+'</span>. Opens with these words.'};g.appendChild(b)});
+function route(){var h=(location.hash||"#home").slice(1);if(!document.getElementById(h))h="home";
+[].forEach.call(document.querySelectorAll(".view"),function(v){v.classList.toggle("on",v.id===h)});
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
